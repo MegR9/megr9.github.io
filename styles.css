@@ -18,14 +18,17 @@ h1{
 h2{
     color:var(--accent);
 }
+
 h4{
     color: var(--third);
 }
+
 body{
     background-color: var(--main);
     margin: 0;
     text-align: center;
 }
+
 main{
     padding: 0 20px;
 }
@@ -60,11 +63,13 @@ ul{
     justify-content: space-evenly;
     align-items: center;
 }
+
 li{
     flex: 1 1 auto;
     text-align: center;
     padding: 8px;
 }
+
 a{
     color: var(--accent);
 }
@@ -76,7 +81,8 @@ a{
 }
 
 button:hover{
-    background-color: darkblue;
+    /*background-color: darkblue;*/
+    background-color: var(--accent);
     border-color: white;
     color: white;
     transform: scale(1.05);
